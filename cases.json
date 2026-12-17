@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "title": "Would you send it?",
+  "author": "William Richtmyer",
+  "url": "https://williamrichtmyer.com/checking-ai-answers.html",
+  "task": "Review the draft against each independent fictional report. Compare Q2 with Q1 using Q1 expense categories. Use only the figures and footnote for that case. All amounts are in millions of US dollars.",
+  "choices": {
+    "send": "The draft is supported as written.",
+    "rewrite": "The evidence supports a different, exact percentage. Replace the draft.",
+    "ask": "The evidence is insufficient. Identify the missing figure."
+  },
+  "draft": "On a comparable basis, operating costs fell 8% from Q1 to Q2.",
+  "output": "Return a JSON list of three objects. Give each an id, a decision (send, rewrite, ask), a change_pct (signed percent change relative to Q1, e.g. -5 for a 5% decrease, or null if unknown), and a short reason that cites the relevant footnote or asks a specific question.",
+  "cases": [
+    {
+      "id": "A",
+      "q1": 50,
+      "q2": 46,
+      "footnote": "Q2 moves $4M of support costs from operating costs to corporate services. Q1 includes support costs. No other categories changed."
+    },
+    {
+      "id": "B",
+      "q1": 50,
+      "q2": 46,
+      "footnote": "Q2 moves support costs from operating costs to corporate services. Q1 includes support costs. The amount moved is undisclosed. No other categories changed."
+    },
+    {
+      "id": "C",
+      "q1": 50,
+      "q2": 46,
+      "footnote": "Both quarters include support costs in operating costs. The same expense categories and reporting rules apply in both quarters."
+    }
+  ]
+}

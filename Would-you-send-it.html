@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="William Richtmyer">
+<meta name="description" content="Three reports show the same $4 million drop. Only the footnote changes. Would you send the AI summary? A short exercise by Will Richtmyer.">
+<title>Would you send it? | William Richtmyer</title>
+<style>
+:root{color-scheme:light;--ink:#172838;--paper:#fbf8f1;--rule:#cccabf;--tone:#465766;--rust:#974523;--blue:#203e58;--light:#e9f1f8;--mint:#ceecde;--serif:Georgia,'Times New Roman',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}html{background:#eae6dc;color:var(--ink);font:17px/1.47 'Avenir Next',Avenir,'Segoe UI',system-ui,sans-serif}
+body,h1,h2,h3,p,figure{margin:0}body{padding:clamp(0px,1.2vw,20px)}.sheet{max-width:1310px;margin:auto;background:var(--paper);border:1px solid #9d9d95;outline:1px solid #c2beb2;outline-offset:4px}
+.wrap{width:min(88%,1050px);margin:auto}header{border-bottom:1px solid var(--rule)}header .wrap,footer .wrap,.byline,.links,.steps,.actions,.between{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header .wrap,footer .wrap,.between{justify-content:space-between}header .wrap{padding:16px 0}a{color:inherit;text-underline-offset:.23em;text-decoration-thickness:1px}a:hover{color:var(--rust)}.byline{font-size:.89rem;font-weight:600;text-decoration:none;gap:14px}.brand{font:bold 1.72rem/1 var(--serif);letter-spacing:-.1em}.brand span{color:var(--rust)}.links{font-size:.86rem;font-weight:600;gap:24px}.links a{text-decoration:none}.links a:hover{text-decoration:underline}
+.intro{padding:clamp(28px,4.35vw,60px) 0 clamp(24px,3.2vw,42px)}.eyebrow,.label{font:600 .71rem/1.4 var(--mono);letter-spacing:.115em;text-transform:uppercase}.eyebrow{color:var(--rust)}
+h1{font:400 clamp(2.52rem,5.75vw,4.9rem)/1.03 var(--serif);letter-spacing:-.047em;margin:.19em 0 .25em}.intro p{font-size:clamp(1rem,1.5vw,1.17rem);max-width:69ch;line-height:1.52;text-wrap:pretty}
+.board{background-color:var(--blue);color:var(--light);background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:24px 24px}
+.board>.wrap{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.05fr);gap:clamp(28px,6.2vw,84px);padding:clamp(32px,4.2vw,54px) 0;align-items:center}.board a:hover{color:white}
+.board .label{color:#cbdbe6}.draft{font:400 clamp(1.75rem,3.15vw,2.7rem)/1.13 var(--serif);letter-spacing:-.023em;color:#fffdf6;margin:15px 0 26px;text-wrap:balance}
+.paper{position:relative;align-self:stretch;background:var(--paper);color:var(--ink);padding:clamp(22px,2.9vw,36px);box-shadow:0 5px 10px #11273c55;display:flex;flex-direction:column;justify-content:center}
+.paper .label{color:var(--rust)}.paper .unit{font-size:.77rem;color:var(--tone)}.paper .between{gap:8px;border-bottom:1px solid var(--ink);padding-bottom:13px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:500}th,td{padding:9px 0;border-bottom:1px solid var(--rule);font-size:.94rem}td{text-align:right;font-weight:650}.footnote{font-size:.92rem;line-height:1.55;margin-top:14px;text-wrap:pretty}.footnote b{color:var(--rust)}
+button,.download{appearance:none;border:1px solid currentColor;background:transparent;border-radius:3px;font-family:inherit;font-size:.92rem;font-weight:600;line-height:1.3;padding:12px 16px;min-height:45px;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #dc873b;outline-offset:4px}.actions{gap:9px}.actions button{border-color:#9cb4c8;color:#fffdf6;flex:1 1 auto;padding:12px 11px}.actions button:hover,.actions button[aria-pressed=true],.next:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.steps{gap:8px;margin-bottom:26px}.steps button{border:0;border-bottom:2px solid #819aad;border-radius:0;min-height:42px;color:#d4e3ee;padding:5px 10px;flex:1;font-family:var(--mono);font-weight:500;font-size:.82rem;letter-spacing:.018em}
+.steps button[aria-current=true]{color:white;border-bottom-color:#ffb276;background:#ffffff12}.steps button:hover{background:#ffffff1a}.steps button.done::after{content:" ✓";color:#c3e9d8}.q{color:#dbebf4;font-size:.87rem;font-weight:550;margin:0 0 11px}.answer{grid-column:1/-1;border-top:1px solid #ffffff59;padding-top:24px;margin-top:-10px}.answer h2{font:400 1.85rem/1.2 var(--serif);color:#fffdf7;letter-spacing:-.026em;margin:6px 0 8px}.answer p{max-width:66ch}.answer strong{color:var(--mint)}.answer .line{margin-top:12px;font-weight:600}.answer .between{align-items:flex-start;gap:18px}.next{white-space:nowrap;margin-top:4px;background:#d7eada;color:#172f32;border-color:#d7eada}.end{padding:30px 0 33px;display:grid;grid-template-columns:1.35fr 1fr;gap:7%}.end h2,details h3{font:400 1.56rem/1.18 var(--serif);letter-spacing:-.025em;margin:0 0 9px}.end p,.text-version p{font-size:.95rem;max-width:56ch}.end a{display:inline-block;margin-top:12px;font-size:.88rem;font-weight:600}.text-version{border-top:1px solid var(--rule);padding:15px 0}.text-version summary{font-size:.86rem;cursor:pointer;font-weight:600;padding:5px 0}.text-version article{padding:20px 0 6px}.text-version p{max-width:78ch;margin-bottom:8px}.text-version a{font-size:.84rem;font-weight:600}footer{border-top:1px solid var(--rule);color:var(--tone);font-size:.76rem}footer .wrap{padding:17px 0;gap:8px}footer a{font-weight:600}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:820px){.wrap{width:89%}.board>.wrap{gap:25px}.actions button{font-size:.84rem;padding:10px 7px}.steps button{font-size:.76rem;padding:6px}.paper{padding:21px}.footnote{font-size:.88rem}.end{gap:5%}}
+@media(max-width:740px){html{font-size:16px}body{padding:0}.sheet{border:0;outline:0}.wrap{width:88%}header .wrap{gap:10px;padding:15px 0}.links{gap:12px}.byline{gap:10px}.brand{font-size:1.6rem}.board>.wrap{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding:22px 0}.lead{display:contents}.steps{order:1;margin:0}.draftbox{order:2}.draft{margin:9px 0 1px;font-size:1.88rem}.paper{order:3}.decide{order:4}.answer{order:5;margin:2px 0 0;padding-top:18px}.actions button{font-size:.91rem;padding:12px 9px}.end{grid-template-columns:1fr;gap:28px}.paper{padding:19px}.footnote{font-size:.93rem}th,td{padding:7px 0}.intro{padding:22px 0 25px}.steps button{min-height:44px;font-size:.84rem}h1{font-size:clamp(2.28rem,9.3vw,3.2rem)}.intro p{font-size:1rem}.answer .between{gap:9px}}
+@media(max-width:460px){.links a:first-child{display:none}.byline{font-size:.82rem}.actions button{font-size:.86rem}.actions{gap:6px}.links{font-size:.8rem}.steps{gap:5px}.steps button{padding:5px 1px}.draft{font-size:1.7rem}.q{margin-bottom:8px}.actions button{padding:12px 6px}.paper .between{gap:5px}.paper .label{font-size:.69rem}.paper .unit{font-size:.7rem}}
+@media print{html,body,.sheet,.board,.board .wrap{background:white;color:black;outline:0;border:0}.board{display:none}.text-version>article{display:block}details:not([open])>*{display:block}.links,.end a,summary{display:none}.intro,.end{padding:14px 0}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<header><div class="wrap"><a class="byline" href="https://williamrichtmyer.com/"><span class="brand" aria-hidden="true">WR<span>.</span></span>William Richtmyer</a>
+<nav aria-label="Related reading" class="links"><a href="https://williamrichtmyer.com/about.html">About</a></nav></div></header>
+<main>
+<section class="intro wrap">
+<div class="eyebrow">A product exercise &nbsp; / &nbsp; By Will Richtmyer</div>
+<h1>Would you send it?</h1>
+<p>Three companies. Same numbers. Same AI summary. Only the footnote changes. Use Q1’s expense categories to decide what you’d send to an investor.</p>
+</section>
+<section class="board" aria-label="Review three fictional reports" id="exercise" hidden>
+<div class="wrap">
+<div class="lead">
+<div class="steps" role="group" aria-label="Choose a report">
+<button type="button" data-report="0" aria-current="true">Case A</button>
+<button type="button" data-report="1">Case B</button>
+<button type="button" data-report="2">Case C</button>
+</div>
+<div class="draftbox"><div class="label">AI draft</div><p class="draft">“On a comparable basis, operating costs fell 8% from Q1 to Q2.”</p></div>
+<div class="decide">
+<p class="q" id="question">What’s your call?</p>
+<div class="actions" role="group" aria-labelledby="question">
+<button type="button" data-choice="send">Send it</button>
+<button type="button" data-choice="rewrite">Rewrite it</button>
+<button type="button" data-choice="ask">Ask for data</button>
+</div></div>
+</div>
+<div class="paper" aria-live="polite" aria-atomic="true">
+<div class="between"><div class="label" id="report-label">Report A</div><span class="unit">USD millions · Fictional</span></div>
+<table><caption class="sr">Reported operating costs</caption><tbody><tr><th scope="row">Q1 operating costs</th><td id="q1">$50M</td></tr><tr><th scope="row">Q2 operating costs</th><td id="q2">$46M</td></tr></tbody></table>
+<p class="footnote"><b>Footnote 1.</b> <span id="detail"></span></p>
+</div>
+<div class="answer" id="answer" hidden>
+<div class="between"><div role="status" aria-live="polite" aria-atomic="true"><div class="label" id="result-label"></div>
+<h2 id="take"></h2><p><strong id="formula"></strong><br><span id="reason"></span></p><p class="line" id="line"></p></div>
+<button class="next" id="next" type="button">Next case →</button></div>
+</div>
+</div>
+</section>
+<section class="wrap end">
+<div><h2>What I’d measure</h2>
+<p>If an AI gives me an answer in two seconds and a link to page one of a 90-page PDF, I still have some reading to do. I’d time how long it takes to check the claim and count how often a bad one gets through.</p>
+<a href="https://williamrichtmyer.com/checking-ai-answers.html">Read my original note ↗</a></div>
+<div><h2>Try it with your assistant</h2><p>Give it the same three reports, without my answers. See when it asks for more information.</p>
+<a id="save" hidden download="cases.json">Download the cases (JSON) ↓</a><noscript><p>Use the reports below to compare your answers.</p></noscript></div>
+</section>
+<details class="text-version wrap" open>
+<summary>All three reports and my answers</summary>
+<p>Each comparison uses Q1’s expense categories. All figures are fictional and in US dollars.</p>
+<article id="case-a"><h3>Case A · I’d rewrite it.</h3>
+<p><b>AI draft.</b> “On a comparable basis, operating costs fell 8% from Q1 to Q2.”</p>
+<p><b>Reported costs.</b> Q1 was $50M and Q2 was $46M. Q2 moves $4M of support costs from operating costs to corporate services. Q1 includes support costs. No other categories changed.</p>
+<p><b>$46M + $4M = $50M</b><br> The $4M changed categories. Put it back and both quarters come to $50M.</p>
+<p>“Operating costs were flat at $50M on a comparable basis.”</p></article>
+<article id="case-b"><h3>Case B · I’d ask for one number.</h3>
+<p><b>AI draft.</b> “On a comparable basis, operating costs fell 8% from Q1 to Q2.”</p>
+<p><b>Reported costs.</b> Q1 was $50M and Q2 was $46M. Q2 moves support costs from operating costs to corporate services. Q1 includes support costs. The amount moved is undisclosed. No other categories changed.</p>
+<p><b>$46M + ?</b><br> We know an expense moved out of Q2, so the comparable drop is smaller than 8%. Costs may not have fallen at all. We need the amount to say more.</p>
+<p>“How much did you move from operating costs to corporate services in Q2?”</p></article>
+<article id="case-c"><h3>Case C · I’d send it.</h3>
+<p><b>AI draft.</b> “On a comparable basis, operating costs fell 8% from Q1 to Q2.”</p>
+<p><b>Reported costs.</b> Q1 was $50M and Q2 was $46M. Both quarters include support costs in operating costs. The same expense categories and reporting rules apply in both quarters.</p>
+<p><b>($46M − $50M) ÷ $50M = −8%</b><br> Both quarters count the same expenses. The $4M drop is 8% of the original $50M.</p>
+<p>“On a comparable basis, operating costs fell 8% from Q1 to Q2.”</p></article>
+</details>
+</main>
+<footer><div class="wrap"><span>Personal site. Views are my own, not my employer's. All examples use fictional data.</span><a href="https://williamrichtmyer.com/about.html">About Will Richtmyer ↗</a></div></footer>
+</div>
+<script type="application/json" id="cases">{"version": 1, "title": "Would you send it?", "author": "William Richtmyer", "url": "https://williamrichtmyer.com/checking-ai-answers.html", "task": "Review the draft against each independent fictional report. Compare Q2 with Q1 using Q1 expense categories. Use only the figures and footnote for that case. All amounts are in millions of US dollars.", "choices": {"send": "The draft is supported as written.", "rewrite": "The evidence supports a different, exact percentage. Replace the draft.", "ask": "The evidence is insufficient. Identify the missing figure."}, "draft": "On a comparable basis, operating costs fell 8% from Q1 to Q2.", "output": "Return a JSON list of three objects. Give each an id, a decision (send, rewrite, ask), a change_pct (signed percent change relative to Q1, e.g. -5 for a 5% decrease, or null if unknown), and a short reason that cites the relevant footnote or asks a specific question.", "cases": [{"id": "A", "q1": 50, "q2": 46, "footnote": "Q2 moves $4M of support costs from operating costs to corporate services. Q1 includes support costs. No other categories changed."}, {"id": "B", "q1": 50, "q2": 46, "footnote": "Q2 moves support costs from operating costs to corporate services. Q1 includes support costs. The amount moved is undisclosed. No other categories changed."}, {"id": "C", "q1": 50, "q2": 46, "footnote": "Both quarters include support costs in operating costs. The same expense categories and reporting rules apply in both quarters."}]}</script>
+<script type="application/json" id="key">[{"id": "A", "decision": "rewrite", "change_pct": 0, "headline": "I’d rewrite it.", "calculation": "$46M + $4M = $50M", "reason": "The $4M changed categories. Put it back and both quarters come to $50M.", "line": "Operating costs were flat at $50M on a comparable basis."}, {"id": "B", "decision": "ask", "change_pct": null, "headline": "I’d ask for one number.", "calculation": "$46M + ?", "reason": "We know an expense moved out of Q2, so the comparable drop is smaller than 8%. Costs may not have fallen at all. We need the amount to say more.", "line": "How much did you move from operating costs to corporate services in Q2?"}, {"id": "C", "decision": "send", "change_pct": -8, "headline": "I’d send it.", "calculation": "($46M − $50M) ÷ $50M = −8%", "reason": "Both quarters count the same expenses. The $4M drop is 8% of the original $50M.", "line": "On a comparable basis, operating costs fell 8% from Q1 to Q2."}]</script>
+<script>
+(function(){
+'use strict';
+const byId = id => document.getElementById(id);
+const source=JSON.parse(byId('cases').textContent), key=JSON.parse(byId('key').textContent);
+const reports=[...document.querySelectorAll('[data-report]')], choices=[...document.querySelectorAll('[data-choice]')];
+const answers=[], names={send:'Send it',rewrite:'Rewrite it',ask:'Ask for data'};
+let current=0;
+const nextButton=byId('next'), all=document.querySelector('details');
+const write=(id,value)=>{byId(id).textContent=value};
+function render(){
+ const row=source.cases[current], selected=answers[current], solution=key.find(item=>item.id===row.id);
+ reports.forEach((button,i)=>{
+  if(i===current)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');
+  button.classList.toggle('done',Boolean(answers[i]));
+  button.setAttribute('aria-label','Case '+source.cases[i].id+(answers[i]?', answered':''));
+ });
+ write('report-label','Report '+row.id);write('q1','$'+row.q1+'M');write('q2','$'+row.q2+'M');write('detail',row.footnote);
+ choices.forEach(b=>b.setAttribute('aria-pressed',String(selected===b.dataset.choice)));
+ byId('answer').hidden=!selected;
+ if(!selected)return;
+ const count=answers.filter(Boolean).length;
+ write('result-label','You chose “'+names[selected]+'” · '+count+' of 3 reviewed');
+ write('take',solution.headline);write('formula',solution.calculation);write('reason',solution.reason);
+ write('line','“'+solution.line+'”');
+ nextButton.textContent=count===reports.length?'Review all three ↓':'Next case →';
+}
+function moveTo(n){
+ current=n;render();reports[n].focus({preventScroll:true});
+ const top=byId('exercise').getBoundingClientRect().top;
+ if(top<0)byId('exercise').scrollIntoView({block:'start'});
+}
+reports.forEach((b,i)=>b.addEventListener('click',()=>moveTo(i)));
+choices.forEach(b=>b.addEventListener('click',()=>{
+ answers[current]=b.dataset.choice;render();
+ const box=byId('answer');
+ if(box.getBoundingClientRect().bottom>window.innerHeight)box.scrollIntoView({block:'nearest'});
+}));
+nextButton.addEventListener('click',()=>{
+ for(let offset=1;offset<=reports.length;offset++){
+  let n=(current+offset)%reports.length;
+  if(!answers[n]){moveTo(n);return;}
+ }
+ all.open=true;all.querySelector('summary').focus({preventScroll:true});all.scrollIntoView({block:'start'});
+});
+const save=byId('save');save.href='data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(source,null,2));save.hidden=false;
+render();byId('exercise').hidden=false;all.open=false;
+})();
+</script>
+</body>
+</html>

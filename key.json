@@ -1,0 +1,29 @@
+[
+  {
+    "id": "A",
+    "decision": "rewrite",
+    "change_pct": 0,
+    "headline": "I’d rewrite it.",
+    "calculation": "$46M + $4M = $50M",
+    "reason": "The $4M changed categories. Put it back and both quarters come to $50M.",
+    "line": "Operating costs were flat at $50M on a comparable basis."
+  },
+  {
+    "id": "B",
+    "decision": "ask",
+    "change_pct": null,
+    "headline": "I’d ask for one number.",
+    "calculation": "$46M + ?",
+    "reason": "We know an expense moved out of Q2, so the comparable drop is smaller than 8%. Costs may not have fallen at all. We need the amount to say more.",
+    "line": "How much did you move from operating costs to corporate services in Q2?"
+  },
+  {
+    "id": "C",
+    "decision": "send",
+    "change_pct": -8,
+    "headline": "I’d send it.",
+    "calculation": "($46M − $50M) ÷ $50M = −8%",
+    "reason": "Both quarters count the same expenses. The $4M drop is 8% of the original $50M.",
+    "line": "On a comparable basis, operating costs fell 8% from Q1 to Q2."
+  }
+]
